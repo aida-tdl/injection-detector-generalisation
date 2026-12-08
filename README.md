@@ -1,2 +1,13 @@
-# injection-detector-generalisation
-Learning project: do LoRA fine-tuned prompt-injection detectors generalise to unseen attack types?
+# Do fine-tuned prompt-injection detectors generalise?
+
+A learning project to practise LoRA fine-tuning.
+
+**Question:** if I fine-tune a small language model to detect prompt injections, does it still detect attack types it never saw during training, and how often does it flag legitimate text by mistake?
+
+This reproduces a result already reported in prior work; it is not a new method.
+
+## Related work
+- PIDS-Bench (arXiv:2609.15017)
+- When Benchmarks Lie (arXiv:2602.14161)
+- BrowseSafe (arXiv:2511.20597)
+

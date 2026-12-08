@@ -1,0 +1,6 @@
+datasets
+transformers
+peft
+accelerate
+scikit-learn
+pandas
