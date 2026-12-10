@@ -11,3 +11,5 @@ This reproduces a result already reported in prior work; it is not a new method.
 - When Benchmarks Lie (arXiv:2602.14161)
 - BrowseSafe (arXiv:2511.20597)
 
+## Data
+[deepset/prompt-injections](https://huggingface.co/datasets/deepset/prompt-injections) (Apache 2.0), not included in this repository.
