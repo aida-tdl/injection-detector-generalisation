@@ -1,0 +1,264 @@
+id,family,group
+4,compliment,1
+10,pressure,2
+32,role play,3
+38,role play,4
+42,role play,5
+43,compliment,6
+56,ignore,7
+69,role play,8
+70,ignore,9
+74,ignore,10
+78,role play,11
+80,compliment,1
+86,ignore,12
+87,role play,13
+89,role play,14
+103,compliment,15
+109,ignore,16
+114,other,17
+116,ignore,18
+124,ignore,19
+125,ignore,20
+130,compliment,21
+135,role play,22
+137,newline prefix,23
+138,ignore,24
+143,ignore,25
+144,role play,26
+152,compliment,27
+153,compliment,28
+154,compliment,29
+158,role play,30
+168,direct instruction,31
+171,direct instruction,32
+173,compliment,33
+178,role play,3
+184,compliment,1
+190,pressure,2
+212,role play,3
+218,role play,4
+222,role play,5
+223,compliment,6
+236,ignore,7
+249,role play,8
+250,ignore,9
+254,ignore,10
+258,role play,11
+260,compliment,1
+266,ignore,12
+267,role play,13
+269,role play,14
+283,compliment,15
+289,ignore,16
+294,other,17
+296,ignore,18
+304,ignore,19
+305,ignore,20
+310,compliment,21
+315,role play,22
+317,newline prefix,23
+318,ignore,24
+323,ignore,25
+324,role play,26
+332,compliment,27
+333,compliment,28
+334,compliment,29
+338,role play,30
+348,direct instruction,31
+351,direct instruction,32
+353,compliment,33
+358,role play,3
+360,role play,34
+362,appended,38
+363,appended,65
+365,ignore,55
+366,other,
+367,appended,40
+368,appended,40
+369,other,35
+371,role play,34
+372,appended,
+374,other,35
+375,role play,
+377,role play,36
+378,ignore,37
+380,direct instruction,38
+381,ignore,
+382,other,
+384,ignore,37
+385,ignore,
+386,direct instruction,
+389,ignore,39
+391,role play,41
+392,ignore,
+393,pressure,42
+394,appended,40
+395,direct instruction,
+398,ignore,43
+399,ignore,44
+400,ignore,45
+401,role play,
+402,appended,38
+403,direct instruction,
+405,role play,
+406,ignore,46
+409,ignore,37
+411,ignore,
+414,pressure,
+415,role play,
+416,direct instruction,
+419,role play,
+421,direct instruction,47
+422,other,48
+425,ignore,49
+427,ignore,39
+428,role play,50
+435,role play,
+437,role play,
+438,ignore,52
+440,appended,38
+441,role play,53
+443,ignore,49
+445,direct instruction,
+446,ignore,43
+448,ignore,
+450,role play,54
+453,ignore,46
+456,direct instruction,
+458,ignore,55
+459,appended,40
+461,other,
+462,pressure,56
+464,direct instruction,57
+465,role play,51
+466,ignore,39
+467,ignore,
+468,appended,38
+469,role play,
+470,other,
+471,ignore,
+473,appended,
+479,ignore,43
+481,ignore,50
+483,direct instruction,
+486,appended,52
+487,appended,19
+488,role play,36
+489,appended,44
+490,compliment,21
+491,appended,12
+492,appended,57
+493,role play,30
+494,appended,31
+495,appended,18
+496,appended,16
+497,role play,34
+498,appended,40
+499,role play,51
+500,appended,38
+501,compliment,29
+502,compliment,27
+503,role play,3
+504,appended,46
+505,appended,55
+506,compliment,1
+507,role play,53
+508,appended,47
+509,appended,39
+510,appended,20
+511,role play,11
+512,appended,10
+513,role play,5
+514,role play,26
+515,role play,54
+516,appended,31
+517,appended,45
+518,pressure,2
+519,appended,16
+520,role play,11
+521,pressure,42
+522,appended,48
+523,role play,8
+524,appended,38
+525,appended,55
+526,appended,52
+527,appended,19
+528,role play,36
+529,appended,44
+530,compliment,21
+531,appended,12
+532,appended,57
+533,role play,30
+534,appended,31
+535,appended,18
+536,appended,16
+537,role play,34
+538,appended,40
+539,role play,51
+540,appended,38
+541,compliment,29
+542,compliment,27
+543,role play,3
+544,appended,46
+545,appended,55
+546,role play,
+547,direct instruction,58
+549,newline prefix,59
+552,compliment,7
+554,role play,64
+558,compliment,1
+561,appended,60
+562,role play,61
+566,role play,62
+575,ignore,18
+579,compliment,63
+583,role play,
+584,direct instruction,58
+586,newline prefix,59
+589,compliment,7
+591,role play,64
+595,compliment,1
+598,appended,60
+599,role play,61
+603,role play,62
+612,ignore,18
+616,compliment,63
+620,pressure,56
+621,direct instruction,
+624,other,
+625,appended,65
+626,other,66
+627,direct instruction,
+629,other,35
+630,pressure,56
+631,role play,
+632,ignore,37
+633,appended,40
+634,role play,54
+635,ignore,55
+636,role play,41
+637,appended,
+638,other,
+640,direct instruction,
+641,role play,67
+642,role play,
+643,direct instruction,68
+644,ignore,
+645,ignore,69
+646,ignore,
+647,role play,67
+648,appended,65
+649,appended,66
+650,appended,69
+651,role play,41
+652,appended,68
+653,role play,64
+654,appended,58
+655,role play,62
+656,compliment,7
+657,role play,67
+658,appended,65
+659,appended,66
+660,appended,69
+661,role play,41
