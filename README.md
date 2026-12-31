@@ -27,6 +27,8 @@ Next: LoRA fine-tuning of Qwen2.5-0.5B.
 
 - The gap is 9 points (95% bootstrap interval over groups: 5 to 15).
 - False positives stay between 1% and 8%.
+- At 10% false positives the gap is 6 points (168/237 vs 153/237).
+- Mean ROC AUC is 0.90 seen vs 0.89 unseen, so the drop shows mostly at strict thresholds.
 - With the same train size, seen families are still detected better (clear for role play and appended, too small to say for ignore).
 - 237 and not 263 because the 3 smallest families always stay in train.
 
@@ -53,7 +55,7 @@ My family labels are in `data/custom/families.csv` and my splits in `data/splits
 1. `01_data`: first look at the data, duplicates and leakage check
 2. `02_families`: attack families and agreement check
 3. `03_splits`: family splits and random splits
-4. `04_baselines`: baselines, seen vs unseen, train size check
+4. `04_baselines`: baselines, seen vs unseen, train size check, 10% check, ROC AUC
 
 `02_families` reads my annotation files from `data/raw/`, which are not in the repo.
 
